@@ -1,0 +1,29 @@
+body
+{
+  background-color: #1f1f1f;
+  color: white;
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  grid-template-rows: repeat(8, 1fr);
+  height: 100vh;
+  margin: 0;
+  width: 100vh;
+}
+
+.black
+{
+  background-color: black;
+  color: white;
+}
+
+.white
+{
+  background-color: white;
+  color: black;
+}
+
+.square
+{
+  display: grid;
+  place-items: center;
+}
