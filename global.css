@@ -3,20 +3,58 @@ body
   background-color: #1f1f1f;
   color: white;
   display: grid;
-  grid-template-columns: repeat(8, 1fr);
-  grid-template-rows: repeat(8, 1fr);
+  grid-template-columns: 1fr 1fr;
   height: 100vh;
   margin: 0;
-  width: 100vh;
+  width: 100vw;
 }
 
-.black
+.chessboard
+{
+  height: 100vh;
+  width: 100vh;
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  grid-template-rows: repeat(8, 1fr);
+}
+
+.pawn
+{
+  display: grid;
+  place-items: center;
+  border-radius: 15px;
+  min-height: 2vh;
+  min-width: 2vh;
+}
+
+.pawn.black
 {
   background-color: black;
   color: white;
 }
 
-.white
+.pawn.white
+{
+  background-color: white;
+  color: black;
+}
+
+.piece
+{
+  display: grid;
+  place-items: center;
+  border-radius: 30px;
+  min-height: 4vh;
+  min-width: 4vh;
+}
+
+.piece.black
+{
+  background-color: black;
+  color: white;
+}
+
+.piece.white
 {
   background-color: white;
   color: black;
@@ -26,4 +64,22 @@ body
 {
   display: grid;
   place-items: center;
+}
+
+.square.black
+{
+  background-color: #1f1f1f;
+  color: #cccccc;
+}
+
+.square.white
+{
+  background-color: #cccccc;
+  color: #1f1f1f;
+}
+
+.terminal
+{
+  background-color: #1f1f1f;
+  color: #0dbc79
 }
