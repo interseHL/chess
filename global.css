@@ -1,3 +1,8 @@
+*
+{
+  font-family: 'Times New Roman';
+}
+
 body
 {
   background-color: #1f1f1f;
@@ -78,8 +83,37 @@ body
   color: #1f1f1f;
 }
 
-.terminal
+.field
+{
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid #888;
+  border-radius: 4px;
+  padding: 0 8px;
+}
+
+.prefix
 {
   background-color: #1f1f1f;
-  color: #0dbc79
+  color: #0dbc79;
+  margin-right: 5px;
+}
+
+.field input
+{
+  border: 0;
+  background-color: #1f1f1f;
+  color: #0dbc79;
+  text-align: start;
+  font-family: 'Fira Code';
+}
+
+.field input:focus
+{
+  border: 0;
+  background-color: #1f1f1f;
+  color: #0dbc79;
+  text-align: start;
+  font-family: 'Fira Code';
+  outline: none;
 }
