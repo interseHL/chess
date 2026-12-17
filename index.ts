@@ -1,3 +1,4 @@
+import Pawn from "./pawn"
 import Square from "./square"
 
 var squares = Array.from({ length: 8 }, (_, f) => Array.from({ length: 8 }, (_, r) => new Square(f, r)))
@@ -9,13 +10,20 @@ var input = <HTMLInputElement>document.getElementById('input')!
 var F = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h']
 var R = ['1', '2', '3', '4', '5', '6', '7', '8']
 
-function place(...pieces: string[])
+function place()
 {
-  for (var f = 0, P = pieces, r = rank - 1; f < 8; f++)
+  for (var f = 0; f < 8; f++)
   {
-    var square = document.getElementById(F[f] + R[r])!
+    for (var r = 0; r < 8; r++)
+    {
+      var div = document.getElementById(F[f] + R[r])!
+      var square = squares[f][r]!
 
-    square.appendChild(Object.assign(document.createElement('div'), { classList: `${color} ${P.length ? P[f] : 'pawn'}`, textContent: P.length ? P[f] : 'pawn' }))
+      if (square.occup)
+      {
+        div.appendChild(Object.assign(document.createElement('div'), { textContent: typeof square.occup === 'Pawn' }))
+      }
+    }
   }
 }
 function init()

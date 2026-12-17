@@ -1,3 +1,5 @@
+import Pawn from "./pawn"
+
 var F = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h']
 var R = ['1', '2', '3', '4', '5', '6', '7', '8']
 
@@ -7,7 +9,7 @@ export default class Square
   public file: number
   public rank: number
   public vector: [number, number]
-  public occup?: string
+  public occup?: Pawn
 
   constructor(file: number, rank: number)
   {
